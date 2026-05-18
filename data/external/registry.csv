@@ -1,0 +1,5 @@
+address,city,country,year,surface,units,type,heating
+rue de la Gare 42,Liège,BE,1968,1240,9,Résidentiel collectif,mazout
+avenue Schuman 8,Liège,BE,1985,2100,14,Résidentiel collectif,gaz
+rue des Brasseurs 15,Namur,BE,1972,1650,11,Résidentiel collectif,mazout
+quartier Belval Lot 3,Esch-sur-Alzette,LU,2019,2980,24,Résidentiel collectif,pac
