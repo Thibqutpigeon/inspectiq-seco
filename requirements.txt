@@ -1,0 +1,5 @@
+# La pipeline tourne avec la bibliothèque standard de Python (>= 3.10).
+# Les dépendances ci-dessous ne sont nécessaires que pour les chemins "production" :
+
+anthropic>=0.40    # extraction par LLM (si ANTHROPIC_API_KEY est défini)
+pdfplumber>=0.11   # lecture de vrais rapports PDF (sinon lecture .txt)

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/inspectiq.db
+.venv/
+node_modules/
+.DS_Store
