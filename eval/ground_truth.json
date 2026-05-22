@@ -1,0 +1,15 @@
+{
+  "report_liege.txt": {
+    "year": 1968,
+    "surface": 1240,
+    "defects_count": 6,
+    "defects": [
+      {"poste": "Performance énergétique", "severity": 90},
+      {"poste": "Toiture / étanchéité", "severity": 85},
+      {"poste": "Structure / gros œuvre", "severity": 78},
+      {"poste": "Électricité", "severity": 71},
+      {"poste": "Façade / enveloppe", "severity": 62},
+      {"poste": "CVC / ventilation", "severity": 48}
+    ]
+  }
+}
