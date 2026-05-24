@@ -193,17 +193,4 @@ npm run dev
 
 ---
 
-## Critères d'évaluation — où les retrouver
-
-| Dimension | Dans le projet |
-|-----------|----------------|
-| Réflexion produit | Utilisateur et problème définis (§1), deux parcours métier distincts |
-| Esprit entrepreneurial | Choix autonome de la cible, modèle de revenu récurrent + variable (§2) |
-| Ingénierie des données | Pipeline sur sources hétérogènes PDF / tabulaire / géospatial (§3, Architecture) |
-| IA / Machine Learning | Extraction OCR + LLM avec confiance et évaluation des limites (§4) |
-| Qualité logicielle | Logique métier en fonctions pures isolées de l'UI, dépôt structuré, tests |
-| Communication | Ce README + interface auto-explicative |
-
----
-
 *InspectIQ — démo réalisée pour le challenge SECO. Données illustratives, sources publiques et reproductibles.*
