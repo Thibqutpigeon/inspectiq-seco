@@ -108,6 +108,12 @@ Le scoring (recommandation), les diagnostics réglementaires et l'agenda sont de
 - **MVP terminé plutôt qu'ambition à moitié faite** : périmètre resserré sur deux parcours utilisables de bout en bout.
 - **SQLite plutôt que data warehouse** : suffisant et reproductible au stade MVP ; over-engineering écarté volontairement.
 
+### Limites connues
+
+- **Indice santé à pondération uniforme** : l'indice est calculé comme `100 − moyenne(sévérités des défauts)`, chaque poste pesant autant (moyenne arithmétique simple). C'est volontairement transparent et testable, mais un défaut structurel grave y compte autant qu'un défaut cosmétique. L'évolution prévue est une **pondération par criticité de poste** (ex. structure et énergie surpondérées) et/ou un effet plancher où un seul poste critique tire l'indice vers le bas.
+- **Front sur données figées** : la maquette React affiche des valeurs de démonstration ; elle n'est pas encore branchée sur l'API, qui recalcule ces valeurs. À l'intégration, le front doit consommer les scores calculés par la pipeline.
+- **Extraction IA validée sur un échantillon réduit** : la robustesse aux formats de rapports variés reste à éprouver à plus grande échelle (cf. `eval/`).
+
 ---
 
 ## 5. En production dès demain / ce que j'abandonnerais
