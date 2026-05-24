@@ -27,8 +27,6 @@ flowchart LR
   E --> O2["Veille réglementaire<br/>agenda d'échéances"]
   O1 --> V["Gestionnaire d'actifs<br/>décide & reste conforme"]
   O2 --> V
-  O1 -.-> S["SECO<br/>missions déclenchées"]
-  O2 -.-> S
 ```
 
 ---
