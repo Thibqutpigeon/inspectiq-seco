@@ -161,20 +161,23 @@ inspectiq/
 │   └── inspectiq.db        # sortie de la pipeline (SQLite)
 ├── pipeline/               # ingestion, OCR/LLM, normalisation, chargement
 ├── scoring/                # recommandation, capex, diagnostics, agenda
-├── api/                    # FastAPI
+├── api/                    # API FastAPI (expose la base au front)
 ├── frontend/               # application React (InspectIQ.jsx)
-├── tests/                  # tests de la logique métier et de la pipeline
-└── notebooks/eval.ipynb    # évaluation de l'extraction IA
+├── tests/                  # tests de la logique métier et de la pipeline (stdlib)
+└── eval/                   # évaluation de la précision d'extraction IA
 ```
 
 ## Lancer le projet
 
 ```bash
-# Pipeline + API
+# Pipeline (bibliothèque standard — aucune installation requise)
 cd inspectiq
-pip install -r requirements.txt
-python -m pipeline.run          # ingère les sources et construit inspectiq.db
-uvicorn api.main:app --reload   # expose le scoring
+python -m pipeline.run               # ingère les sources et construit inspectiq.db
+python -m unittest discover -s tests # 12 tests de la logique métier
+python -m eval.evaluate_extraction   # précision de l'extraction IA
+
+# API (optionnelle : pip install fastapi uvicorn)
+uvicorn api.main:app --reload        # expose les résultats au front
 
 # Front-end
 cd frontend
